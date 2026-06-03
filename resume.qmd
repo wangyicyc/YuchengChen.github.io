@@ -76,10 +76,10 @@ Born in December 2003, undergraduate student in Mechanical Design, Manufacturing
 
 ### Wind-Disturbed UAV Target Search and Delivery  
 **Project Leader**｜2024.05 – 2024.10  
-**Project Description**：Outdoor environment: UAV carrying a 1.5L mineral water bottle autonomously flew on an 8m*80m runway, performing the following tasks:  
+**Project Description**：Outdoor environment: UAV carrying a 1.5L mineral water bottle autonomously flew on an 8mx80m runway, performing the following tasks:  
 1. UAV autonomously took off from the designated takeoff point  
-2. Searched for white barrels for delivery in an 8*5m area 30m away from the takeoff point, with three white barrels (diameters: 30, 20, 15 cm) - smaller diameter barrels scored higher  
-3. Reconnoitered dangerous objects in an 8*5 area 65m away from the takeoff point and remotely transmitted data for team members to fill in at the console  
+2. Searched for white barrels for delivery in an 8x5m area 30m away from the takeoff point, with three white barrels (diameters: 30, 20, 15 cm) - smaller diameter barrels scored higher  
+3. Reconnoitered dangerous objects in an 8x5 area 65m away from the takeoff point and remotely transmitted data for team members to fill in at the console  
 4. After completing the above tasks, UAV autonomously returned to the takeoff point and landed  
 **Key Contributions**：  
 1. **Fuzzy PID Controller (C++)**: Implemented fuzzy rules to adaptively adjust PID coefficients for precise control of UAVs under wind disturbances  
