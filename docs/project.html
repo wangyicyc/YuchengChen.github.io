@@ -71,6 +71,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <script src="scripts/language-switcher.js"></script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -144,8 +173,10 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#adaptive-mpc-controller-based-on-reinforcement-learning-ppo" id="toc-adaptive-mpc-controller-based-on-reinforcement-learning-ppo" class="nav-link active" data-scroll-target="#adaptive-mpc-controller-based-on-reinforcement-learning-ppo">Adaptive MPC Controller Based on Reinforcement Learning (PPO)</a></li>
-  <li><a href="#decentralized-multi-robot-ergodic-planning-for-exploration-of-unknown-dynamic-environmentsrss-2026-in-the-pipeline" id="toc-decentralized-multi-robot-ergodic-planning-for-exploration-of-unknown-dynamic-environmentsrss-2026-in-the-pipeline" class="nav-link" data-scroll-target="#decentralized-multi-robot-ergodic-planning-for-exploration-of-unknown-dynamic-environmentsrss-2026-in-the-pipeline">Decentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments(RSS 2026 in the pipeline)</a></li>
+  <li><a href="#navcoc-navigation-cost-guided-optimal-control-under-review-at-rss-2027" id="toc-navcoc-navigation-cost-guided-optimal-control-under-review-at-rss-2027" class="nav-link active" data-scroll-target="#navcoc-navigation-cost-guided-optimal-control-under-review-at-rss-2027">NavCOC: Navigation-Cost-Guided Optimal Control (Under Review at RSS 2027)</a></li>
+  <li><a href="#cato-milp-mixed-integer-linear-programs-for-contact-aided-time-optimal-trajectory-planning-under-review-at-icra-2027" id="toc-cato-milp-mixed-integer-linear-programs-for-contact-aided-time-optimal-trajectory-planning-under-review-at-icra-2027" class="nav-link" data-scroll-target="#cato-milp-mixed-integer-linear-programs-for-contact-aided-time-optimal-trajectory-planning-under-review-at-icra-2027">CATO-MILP: Mixed-Integer Linear Programs for Contact-Aided Time-Optimal Trajectory Planning (Under Review at ICRA 2027)</a></li>
+  <li><a href="#adaptive-mpc-controller-based-on-reinforcement-learning-ppo" id="toc-adaptive-mpc-controller-based-on-reinforcement-learning-ppo" class="nav-link" data-scroll-target="#adaptive-mpc-controller-based-on-reinforcement-learning-ppo">Adaptive MPC Controller Based on Reinforcement Learning (PPO)</a></li>
+  <li><a href="#decentralized-multi-robot-ergodic-planning-for-exploration-of-unknown-dynamic-environments-under-review-at-autonomous-robots" id="toc-decentralized-multi-robot-ergodic-planning-for-exploration-of-unknown-dynamic-environments-under-review-at-autonomous-robots" class="nav-link" data-scroll-target="#decentralized-multi-robot-ergodic-planning-for-exploration-of-unknown-dynamic-environments-under-review-at-autonomous-robots">Decentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments (Under Review at Autonomous Robots)</a></li>
   <li><a href="#wind-disturbed-uav-target-search-delivery" id="toc-wind-disturbed-uav-target-search-delivery" class="nav-link" data-scroll-target="#wind-disturbed-uav-target-search-delivery">Wind-Disturbed UAV Target Search &amp; Delivery</a></li>
   <li><a href="#rd-university-intelligent-robot-creativity-competition---uav-group-a-competition" id="toc-rd-university-intelligent-robot-creativity-competition---uav-group-a-competition" class="nav-link" data-scroll-target="#rd-university-intelligent-robot-creativity-competition---uav-group-a-competition">3rd University Intelligent Robot Creativity Competition - UAV Group A Competition</a></li>
   <li><a href="#obstacle-forest-express-delivery-uav" id="toc-obstacle-forest-express-delivery-uav" class="nav-link" data-scroll-target="#obstacle-forest-express-delivery-uav">Obstacle Forest Express Delivery UAV</a></li>
@@ -174,6 +205,28 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="navcoc-navigation-cost-guided-optimal-control-under-review-at-rss-2027" class="level2 card fade-in delay-1">
+<h2 class="anchored" data-anchor-id="navcoc-navigation-cost-guided-optimal-control-under-review-at-rss-2027">NavCOC: Navigation-Cost-Guided Optimal Control (Under Review at RSS 2027)</h2>
+<p><strong>First Author</strong>｜ 2026.09 – Present<br>
+<strong>Project Description:</strong><br>
+A neuro-symbolic online planning framework for time-critical navigation in unknown cluttered environments. By folding non-convex collision constraints into a learned, dynamics-independent <span class="math inline">\(C^2\)</span> arrival-cost field, NavCOC converts constrained trajectory optimization into unconstrained Differential Dynamic Programming (DDP).</p>
+<p><strong>Key Contributions:</strong><br>
+1. <strong>Occlusion-Aware Cost Inference</strong>: Converts sparse observations such as point clouds into a depth image to extract visible free space and occlusion boundaries, enabling the network to understand 3D geometry and infer reliable costs in occluded regions.<br>
+2. <strong>Safety Guarantee via Separate Costs</strong>: Predicts a smooth global navigation cost and a high local obstacle cost separately (<span class="math inline">\(J_{\text{total}} = J_{\text{nav}} + J_{\text{obs}}\)</span>), keeping high obstacle costs localized without distorting free-space gradients for unconstrained DDP.<br>
+3. <strong>Cross-Dynamics Transfer &amp; Acceleration</strong>: Reduces planning time by up to 5.8× and arrival time by up to 3× over constrained DDP (AL-HOP), while transferring zero-shot from double-integrator to quadrotor dynamics.</p>
+<p><strong>Technologies Used:</strong> Python, C++, PyTorch, Differential Dynamic Programming (DDP), Sobolev Training</p>
+</section>
+<section id="cato-milp-mixed-integer-linear-programs-for-contact-aided-time-optimal-trajectory-planning-under-review-at-icra-2027" class="level2 card fade-in delay-1">
+<h2 class="anchored" data-anchor-id="cato-milp-mixed-integer-linear-programs-for-contact-aided-time-optimal-trajectory-planning-under-review-at-icra-2027">CATO-MILP: Mixed-Integer Linear Programs for Contact-Aided Time-Optimal Trajectory Planning (Under Review at ICRA 2027)</h2>
+<p><strong>First Author</strong>｜ 2026.06 – 2026.10<br>
+<strong>Project Description:</strong><br>
+Addresses time-optimal trajectory planning among obstacles by allowing the robot to actively make contact with obstacle surfaces to rebound and redirect its velocity with minimal deceleration, rather than strictly avoiding all obstacles.</p>
+<p><strong>Key Contributions:</strong><br>
+1. <strong>MILP Contact Formulation</strong>: Formulates contact activation and switched dynamics at discrete time points within a Mixed-Integer Linear Program (MILP).<br>
+2. <strong>Exact Discrete-Time Spring Contact Dynamics</strong>: Derives discrete-time linear dynamics that admit an exact spring contact model with linearly varying spring forces between discrete time points.<br>
+3. <strong>Time-Optimal Gains</strong>: Reduces arrival time relative to collision-free planning by 10.9%–17.1% on a flat quadrotor and 7.1%–9.4% on a double integrator with only brief contact maneuvers.</p>
+<p><strong>Technologies Used:</strong> Python, C++, Mixed-Integer Linear Programming (MILP), Trajectory Optimization</p>
+</section>
 <section id="adaptive-mpc-controller-based-on-reinforcement-learning-ppo" class="level2 card fade-in delay-1">
 <h2 class="anchored" data-anchor-id="adaptive-mpc-controller-based-on-reinforcement-learning-ppo">Adaptive MPC Controller Based on Reinforcement Learning (PPO)</h2>
 <p><strong>Project Leader</strong>｜ 2025.12 – 2026.03<br>
@@ -189,8 +242,8 @@ Combined reinforcement learning with model predictive control technology to enha
 4. <strong>C++ and Python Integration</strong>：Implemented differentiable MPC controller in C++ and integrated it into reinforcement learning training (Python), improving training and model inference efficiency</p>
 <p><strong>Technologies Used:</strong>Python, C++, PyTorch, Differentiable MPC, Reinforcement Learning (PPO)</p>
 </section>
-<section id="decentralized-multi-robot-ergodic-planning-for-exploration-of-unknown-dynamic-environmentsrss-2026-in-the-pipeline" class="level2 card fade-in delay-2">
-<h2 class="anchored" data-anchor-id="decentralized-multi-robot-ergodic-planning-for-exploration-of-unknown-dynamic-environmentsrss-2026-in-the-pipeline">Decentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments(RSS 2026 in the pipeline)</h2>
+<section id="decentralized-multi-robot-ergodic-planning-for-exploration-of-unknown-dynamic-environments-under-review-at-autonomous-robots" class="level2 card fade-in delay-2">
+<h2 class="anchored" data-anchor-id="decentralized-multi-robot-ergodic-planning-for-exploration-of-unknown-dynamic-environments-under-review-at-autonomous-robots">Decentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments (Under Review at Autonomous Robots)</h2>
 <p><strong>First Author</strong>｜2025.09 – 2026.02<br>
 <img src="images/iDMED.gif" class="img-fluid" alt="Numerical Simulation"><br>
 <strong>Project Description:</strong><br>

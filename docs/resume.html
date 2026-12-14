@@ -194,7 +194,7 @@ ul.task-list li input[type="checkbox"] {
   <div class="about-contents"><div id="hero-heading" class="profile-card fade-in">
 <section id="self-introduction" class="level1">
 <h1>Self-introduction</h1>
-<p>Born in December 2003, undergraduate student in Mechanical Design, Manufacturing and Automation (Robotics Direction) at Huazhong University of Science and Technology, expected to graduate in June 2026. Admitted to Shanghai Jiao Tong University for master’s degree in Control Science and Engineering starting from September 2026. The current research directions are: optimal control, path planning, and reinforcement learning. There is already an RSS on planning control under review for publication.</p>
+<p>Born in December 2003. Graduated with a B.Eng. in Mechanical Design, Manufacturing and Automation (Robotics Direction) from Huazhong University of Science and Technology in June 2026, and started Master’s studies in Control Science and Engineering at Shanghai Jiao Tong University in September 2026. Research interests include reinforcement learning, deep learning, optimal control, and trajectory planning. Currently has three first-author papers under review at <strong>RSS 2027</strong>, <strong>ICRA 2027</strong>, and <strong>Autonomous Robots</strong>.</p>
 </section>
 </div></div>
 </div>
@@ -214,9 +214,20 @@ ul.task-list li input[type="checkbox"] {
 <section id="education-background" class="level3">
 <h3 data-anchor-id="education-background">Education Background</h3>
 <ul>
+<li><strong>2026.09 – Present</strong><br>
+<strong>Shanghai Jiao Tong University</strong><br>
+Control Science and Engineering | Master’s Student (1st Year)
+<ul>
+<li>Research Outcomes:
+<ol type="1">
+<li><strong>NavCOC: Navigation-Cost-Guided Optimal Control for Online Time-Optimal Navigation</strong> (<em>First Author, Under Review at RSS 2027</em>)</li>
+<li><strong>CATO-MILP: Mixed-Integer Linear Programs for Contact-Aided Time-Optimal Trajectory Planning</strong> (<em>First Author, Under Review at ICRA 2027</em>)</li>
+<li><strong>Decentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments</strong> (<em>First Author, Under Review at Autonomous Robots</em>)</li>
+</ol></li>
+</ul></li>
 <li><strong>2022.09 – 2026.06</strong><br>
 <strong>Huazhong University of Science and Technology (985)</strong><br>
-Mechanical Design, Manufacturing and Automation (Robotics Direction) | Bachelor’s degree (Senior year)
+Mechanical Design, Manufacturing and Automation (Robotics Direction) | B.Eng.
 <ul>
 <li>Weighted GPA: 90/100 (Top 10% in major)</li>
 <li>Core course grades:
@@ -225,9 +236,6 @@ Mechanical Design, Manufacturing and Automation (Robotics Direction) | Bachelor�
 <li>Theoretical Mechanics: 96 | Probability Theory and Mathematical Statistics: 96 | Comprehensive English: 93</li>
 </ul></li>
 </ul></li>
-<li><strong>2026.09 – TBD</strong><br>
-<strong>Shanghai Jiao Tong University (Admitted for postgraduate study)</strong><br>
-Control Science and Engineering (Master’s degree)</li>
 </ul>
 </section>
 <section id="contact" class="level3">
@@ -243,60 +251,64 @@ Control Science and Engineering (Master’s degree)</li>
 <section id="internship" class="level2">
 <h2 data-anchor-id="internship">Internship</h2>
 <section id="section" class="level3">
-<h3 data-anchor-id="section">2025.12.10 - 2026.4.10</h3>
+<h3 data-anchor-id="section">2026.06.16 – 2026.09.01</h3>
 <ul>
-<li><strong>Robosense</strong> | Reinforcement Learning Algorithm Intern<br>
+<li><strong>Meituan (Beijing)</strong> | Algorithm Strategy Intern<br>
 </li>
-<li><strong>Project</strong>: Tennis Ball-catching Cart Reinforcement Learning Model Training and Deployment</li>
+<li><strong>Project</strong>: Flow Matching and Reinforcement Learning-Based Autonomous Driving Trajectory Planning<br>
+</li>
 <li><strong>Main Work</strong>:
 <ol type="1">
-<li><strong>Training of Reinforcement Learning Model</strong>: In the Isaac Gym training environment, the PPO algorithm was implemented based on the rsl_rl reinforcement learning library to train the car to complete the automatic control task of tennis reception.<br>
+<li><strong>Flow Matching Multimodal Trajectory Decoder</strong>: Built a Flow Matching-based trajectory generation Decoder using a fixed anchor vocabulary as the Flow Matching initial state, preserving multimodal trajectory generation under imbalanced data distributions and mitigating mode collapse.<br>
 </li>
-<li><strong>Simulation Environment Migration</strong>: Transferring the original simulation environment based on Isaac Gym to the more high-fidelity MujocoLab (taking into account the high-fidelity feature of Mujoco and the GPU parallel computing capability)</li>
-<li><strong>Research on Sim2Real Gap</strong>: The model was deployed from the virtual training environment to the real physical environment and verified to validate its performance in the real environment.<br>
+<li><strong>RL Safety Fine-Tuning</strong>: Applied reinforcement learning on top of Flow Matching with a tailored reward function, selectively correcting colliding trajectories to significantly reduce collision rates while preserving generation quality.<br>
 </li>
-<li><strong>Design of Tennis Simulator</strong>: During the training process, the dynamics model of the tennis was independently designed in the simulation environment, and an optimizer was designed to optimize the parameters based on the real trajectory data.</li>
+<li><strong>Large-Scale Training &amp; Validation</strong>: Conducted distributed training and closed-loop evaluation across 2M+ driving scenarios on a 4-node × 8-GPU A100 cluster.</li>
+</ol></li>
+</ul>
+</section>
+<section id="section-1" class="level3">
+<h3 data-anchor-id="section-1">2025.12.10 – 2026.04.17</h3>
+<ul>
+<li><strong>Shenzhen Gesong Technology Co., Ltd.</strong> | Algorithm Development Intern<br>
+</li>
+<li><strong>Project</strong>: Reinforcement Learning-Based Whole-Body Control for Tennis Humanoid Robot</li>
+<li><strong>Main Work</strong>:
+<ol type="1">
+<li><strong>PPO Reinforcement Learning &amp; Control</strong>: Building on a pretrained motion prior model, implemented PPO via <code>rsl_rl</code> in <code>MujocoLab</code> to achieve humanoid robot tennis rallying.<br>
+</li>
+<li><strong>Sim2Sim Transfer &amp; Validation</strong>: Transferred policies trained in <code>MujocoLab</code> to <code>Isaac Lab</code> for cross-simulator Sim2Sim validation.<br>
+</li>
+<li><strong>Sim2Real Deployment &amp; Dynamics Calibration</strong>: Deployed trained policies onto a Unitree G1 humanoid robot equipped with a <strong>ZED X</strong> stereo camera, and calibrated aerodynamic drag and ground restitution parameters of the tennis ball dynamics model using real 3D flight and bounce trajectories captured by ZED X to narrow the ball-trajectory Sim2Real gap.</li>
 </ol></li>
 </ul>
 </section>
 </section>
+<section id="research-experience" class="level2">
+<h2 data-anchor-id="research-experience">Research Experience</h2>
+<section id="navcoc-navigation-cost-guided-optimal-control-for-online-time-optimal-navigation" class="level3">
+<h3 data-anchor-id="navcoc-navigation-cost-guided-optimal-control-for-online-time-optimal-navigation">NavCOC: Navigation-Cost-Guided Optimal Control for Online Time-Optimal Navigation</h3>
+<p><strong>First Author</strong>｜<em>Under Review at RSS 2027</em><br>
+- Folds non-convex collision constraints into a learned arrival-cost field, turning constrained trajectory optimization into unconstrained DDP. - Converts point clouds into depth images to extract visible free space and occlusion cues for occluded-region cost inference, and predicts smooth navigation cost and high local obstacle cost separately to guarantee safety without distorting free-space gradients. - Reduces planning time by up to 5.8× and arrival time by up to 3× over constrained DDP (AL-HOP), transferring zero-shot from double-integrator to quadrotor dynamics.</p>
+</section>
+<section id="cato-milp-mixed-integer-linear-programs-for-contact-aided-time-optimal-trajectory-planning" class="level3">
+<h3 data-anchor-id="cato-milp-mixed-integer-linear-programs-for-contact-aided-time-optimal-trajectory-planning">CATO-MILP: Mixed-Integer Linear Programs for Contact-Aided Time-Optimal Trajectory Planning</h3>
+<p><strong>First Author</strong>｜<em>Under Review at ICRA 2027</em><br>
+- Investigates contact-aided time-optimal planning where a robot actively makes contact with obstacles to rebound and redirect velocity with minimal deceleration. - Formulates switched contact dynamics in a Mixed-Integer Linear Program (MILP) with an exact discrete-time spring contact model, reducing arrival time by 10.9%–17.1% on a flat quadrotor and 7.1%–9.4% on a double integrator over collision-free planning.</p>
+</section>
+<section id="decentralized-multi-robot-ergodic-planning-for-exploration-of-unknown-dynamic-environments" class="level3">
+<h3 data-anchor-id="decentralized-multi-robot-ergodic-planning-for-exploration-of-unknown-dynamic-environments">Decentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments</h3>
+<p><strong>First Author</strong>｜<em>Under Review at Autonomous Robots</em><br>
+- Proposes a unified distributed exploration framework for unknown dynamic environments, integrating Bayesian filtering, time-decaying ergodic metrics, probabilistic connectivity, and an iLQR solver.</p>
+</section>
+</section>
 <section id="project-experience" class="level2">
 <h2 data-anchor-id="project-experience">Project Experience</h2>
-<section id="adaptive-mpc-controller-based-on-reinforcement-learning-ppo" class="level3">
-<h3 data-anchor-id="adaptive-mpc-controller-based-on-reinforcement-learning-ppo">Adaptive MPC Controller Based on Reinforcement Learning (PPO)</h3>
-<p><strong>Project Leader</strong>｜2025.12 – 2026.03<br>
-<strong>Project Description</strong>：Combine reinforcement learning with model predictive control technology to enhance UAV flight robustness in complex environments, especially for scenarios with disturbed positioning information<br>
-<strong>Key Contributions</strong>：<br>
-1. <strong>Algorithm Integration</strong>：Integrated Actor-Critic reinforcement learning algorithm with MPC controller, using reinforcement learning to adaptively adjust the cost function of MPC, enhancing the system’s ability to adapt to environmental changes<br>
-2. <strong>Model Training</strong>：Conducted reinforcement learning training using PPO algorithm, constructing Actor-Critic models with MLP network structure<br>
-3. <strong>Differentiable MPC</strong>：Adopted differentiable MPC framework, incorporating MPC’s optimization process into the reinforcement learning training pipeline<br>
-4. <strong>C++ and Python Integration</strong>：Implemented differentiable MPC controller in C++ and integrated it into reinforcement learning training (Python), improving training and model inference efficiency</p>
-</section>
-<section id="wind-disturbed-uav-target-search-and-delivery" class="level3">
-<h3 data-anchor-id="wind-disturbed-uav-target-search-and-delivery">Wind-Disturbed UAV Target Search and Delivery</h3>
-<p><strong>Project Leader</strong>｜2024.05 – 2024.10<br>
-<strong>Project Description</strong>：Outdoor environment: UAV carrying a 1.5L mineral water bottle autonomously flew on an 8mx80m runway, performing the following tasks:<br>
-1. UAV autonomously took off from the designated takeoff point<br>
-2. Searched for white barrels for delivery in an 8x5m area 30m away from the takeoff point, with three white barrels (diameters: 30, 20, 15 cm) - smaller diameter barrels scored higher<br>
-3. Reconnoitered dangerous objects in an 8x5 area 65m away from the takeoff point and remotely transmitted data for team members to fill in at the console<br>
-4. After completing the above tasks, UAV autonomously returned to the takeoff point and landed<br>
-<strong>Key Contributions</strong>：<br>
-1. <strong>Fuzzy PID Controller (C++)</strong>: Implemented fuzzy rules to adaptively adjust PID coefficients for precise control of UAVs under wind disturbances<br>
-2. <strong>Path Planning Algorithm VFH</strong>: Solved current feasible points based on VFH algorithm and generated smooth paths through B-spline curve optimization<br>
-3. <strong>Filter Algorithm Deployment</strong>: Combined Kalman filter and low-pass filter to remove noise and smooth controller output</p>
-</section>
-<section id="obstacle-forest-express-delivery-uav" class="level3">
-<h3 data-anchor-id="obstacle-forest-express-delivery-uav">Obstacle Forest Express Delivery UAV</h3>
-<p><strong>Project Leader</strong>｜2023.10 – 2024.05<br>
-<strong>Project Description</strong>：Indoor environment: UAV carrying 3×100g express boxes performed tasks in a 10×10m area, including:<br>
-1. Autonomous takeoff from the takeoff point<br>
-2. Searching for 5 existing targets in a 10×8.5m area for delivery, with delivery scores calculated based on delivery accuracy and target weights, while avoiding dense obstacles in the area<br>
-3. After completing task 2, proceeding to the entrance of a 10×1.5m corridor, traversing the corridor to reach the landing point for accurate landing, with two 80cm-wide narrow passages in the corridor<br>
-<strong>Key Contributions</strong>：<br>
-1. <strong>ROS-based Flight Code (C++)</strong>: Implemented obstacle avoidance and delivery tasks in obstacle forest and narrow corridor environments<br>
-2. <strong>Localization and Path Generation</strong>: Deployed FAST-LIO and Ego-Planner for UAV localization and feasible route generation, with MPC controller tracking paths for obstacle avoidance<br>
-3. <strong>MPC Controller (C++)</strong>: Computed control inputs for UAV acceleration online based on target points and constraints to track global paths</p>
-</section>
+<ul>
+<li><strong>Adaptive MPC Controller Based on Reinforcement Learning (PPO)</strong> (<em>Project Leader</em>, 2025.12 – 2026.03): Integrated a C++ differentiable MPC controller with PPO Actor-Critic training in PyTorch to adaptively tune MPC cost weights under localization disturbances.</li>
+<li><strong>Wind-Disturbed UAV Target Search and Delivery</strong> (<em>Project Leader</em>, 2024.05 – 2024.10): Implemented C++ Fuzzy PID control, VFH + B-spline path planning, and Kalman/low-pass filtering for autonomous outdoor payload delivery under wind disturbances.</li>
+<li><strong>Obstacle Forest Express Delivery UAV</strong> (<em>Project Leader</em>, 2023.10 – 2024.05): Deployed ROS-based FAST-LIO localization, Ego-Planner, and an online C++ MPC tracker for indoor obstacle-forest and 80cm narrow-corridor delivery.</li>
+</ul>
 </section>
 </div>
 <section id="research-interests-professional-skills" class="level2 card fade-in delay-3">
@@ -318,9 +330,10 @@ Control Science and Engineering (Master’s degree)</li>
 <section id="research-interests" class="level3">
 <h3 data-anchor-id="research-interests">Research Interests</h3>
 <ul>
+<li>Reinforcement Learning</li>
+<li>Deep Learning</li>
 <li>Optimal Control</li>
 <li>Path Planning</li>
-<li>Reinforcement Learning</li>
 </ul>
 </section>
 </section>
