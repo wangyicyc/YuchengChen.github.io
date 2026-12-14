@@ -1,54 +1,21 @@
 project:
   type: website
   output-dir: docs
-  
+
 website:
-  page-navigation: true
+  page-navigation: false
   title: "Yucheng Chen"
   site-url: https://wangyicyc.github.io
   favicon: images/site-logo.png
-  repo-url: https://wangyicyc.github.io/YuchengChen.github.io/
-  repo-actions: [edit, issue]
-  
-  page-footer:
-    left: |
-      © 2026 Yucheng Chen<br>
-      All rights reserved
-    right: |
-      Made with [Quarto](https://quarto.org/)<br>
-    
-  navbar: 
-    background: "#4361ee"
-    search: true
-    logo: images/site-logo.png
-    logo-alt: "Yucheng Chen"
-    right: 
-      - text: "Resume"
-        href: resume.qmd
-        id: "resume-link"
-      - text: "Project"
-        href: project.qmd
-        id: "project-link"
-      - text: "Language"
-        id: "language-link"
-        menu:
-          - text: "English"
-            href: resume.qmd
-            id: "english-option"
-          - text: "中文"
-            href: resume-zh.qmd
-            id: "chinese-option"
-      - icon: github
-        href: https://github.com
-      - icon: envelope
-        href: mailto:wangyi1113795069@163.com
+  navbar: false
 
 format:
   html:
     theme: styles.scss
-    toc: true            # 启用目录
-    toc-position: right  # 将目录放置在页面的右侧
-    toc-depth: 3         # 设置目录的深度，数字越大，目录越详细
+    page-layout: full
+    toc: false
+    title-block-banner: false
+    include-before-body: _includes/sidebar.html
     include-in-header:
       - text: |
-          <script src="scripts/language-switcher.js"></script>
+          <script src="scripts/language-switcher.js" defer></script>

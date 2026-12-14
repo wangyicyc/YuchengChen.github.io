@@ -1,356 +1,407 @@
 /*-- scss:defaults --*/
 
-/* 主题颜色定义 - 现代清新配色 */
-$theme-primary: #4361ee;      /* 主色调：蓝色 */
-$theme-primary-light: #4895ef;
-$theme-primary-dark: #3a0ca3;
+$body-bg: #ffffff;
+$body-color: #334155;
+$headings-color: #0f172a;
+$link-color: #0284c7;
+$link-hover-color: #0369a1;
 
-$theme-secondary: #f72585;    /* 辅助色：粉色 */
-$theme-accent: #4cc9f0;       /* 强调色：天蓝色 */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
-$theme-neutral-100: #f8f9fa;  /* 浅灰 */
-$theme-neutral-200: #e9ecef;
-$theme-neutral-300: #dee2e6;
-$theme-neutral-400: #ced4da;
-$theme-neutral-500: #adb5bd;
-$theme-neutral-600: #6c757d;
-$theme-neutral-700: #495057;
-$theme-neutral-800: #343a40;
-$theme-neutral-900: #212529;  /* 深灰 */
-
-$theme-success: #4cc9f0;
-$theme-warning: #fca311;
-$theme-error: #f72585;
-$theme-info: #4895ef;
-
-/* 主要背景和字体颜色 */
-$body-bg: $theme-neutral-100;
-$body-color: $theme-neutral-800; /* 正文字体颜色 */
-$headings-color: $theme-primary-dark; /* 标题字体颜色 */
-$link-color: $theme-primary; /* 默认超链接颜色 */
-
-/* 代码样式 */
-$code-color: $theme-neutral-800; /* 代码文本颜色 */
-$code-bg: $theme-neutral-200; /* 代码背景颜色 */
-$code-block-bg-alpha: -0.8; /* 代码块背景的透明度 */
-$background-color: $theme-neutral-100; /* 页面背景色 */
-
-/* 导航栏 */
-$navbar-bg: $theme-primary; /* 导航栏背景颜色 */
-$navbar-color: white; /* 导航栏文字颜色 */
-
-/* 提示框颜色 */
-$callout-color-note: $theme-info;
-$callout-color-tip: $theme-success;
-
-/* 字体设置 */
-@import 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible&display=swap';
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;1,400;1,600&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Source+Code_Pro&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inconsolata&family=Lato&family=Yanone+Kaffeesatz&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=PT+Serif&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Cabin&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Prompt&display=swap');
-
-$font-family-sans-serif: 'Lato', sans-serif; /* 无衬线字体 */
-$font-family-monospace: 'Source Code Pro', monospace; /* 等宽字体 */
-$font-poppins: 'Poppins', sans-serif; 
-$font-pt: 'PT Serif', sans-serif;
-$font-cabin: 'Cabin', sans-serif;
-$font-montserrat: 'Montserrat', sans-serif;
-$font-prompt: 'Prompt', sans-serif;
-
-$font-size-root: 16px; /* 根字体大小 */
-
-/* 链接颜色 */
-$link-color: $theme-primary; /* 链接的颜色为主色调 */
-$link-hover-color: $theme-primary-dark; /* 链接悬停时的颜色为深主色调 */
+$font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+$font-display: 'Space Grotesk', 'Inter', 'PingFang SC', sans-serif;
+$font-mono: 'JetBrains Mono', monospace;
 
 /*-- scss:rules --*/
 
-/* 1. 正文行间距和字体颜色调整 */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 15.5px;
+}
+
 body {
-  line-height: 1.8; /* 正文的行间距设置为 1.8，更加舒适 */
-  color: $theme-neutral-800; /* 正文字体颜色为深灰色 */
-  font-family: $font-family-sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff !important;
+  color: #334155;
+  font-family: $font-sans;
+  line-height: 1.74;
+  -webkit-font-smoothing: antialiased;
 }
 
-/* 2. 列表项的行间距调整 */
-ul, ol {
-  line-height: 1.8; /* 列表项的行间距设置为 1.8 */
+/* Hide Quarto default header/footer chrome & duplicate Trestles avatar */
+header#title-block-header,
+.quarto-title-block,
+#quarto-header,
+.nav-footer,
+div.quarto-about-trestles .about-entity {
+  display: none !important;
 }
 
-/* 3. 超链接颜色和悬停颜色调整 */
-a {
-  color: $theme-primary; /* 超链接的颜色设置为主色调 */
-  text-decoration: none; /* 去除默认的下划线 */
-  transition: color 0.3s ease; /* 添加过渡效果 */
+div.quarto-about-trestles {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 
-a:hover {
-  color: $theme-primary-dark; /* 悬停时的颜色设置为深主色调 */
-  text-decoration: underline; /* 悬停时显示下划线 */
+div.quarto-about-trestles .about-contents {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+  border: none !important;
 }
 
-/* 4. 代码样式高亮调整，背景为浅灰色，github 风格 */
-code {
-  color: $theme-primary-dark; /* 代码文本的颜色，使用主色调 */
-  background-color: $theme-neutral-200; /* 代码块的背景色为浅灰色 */
-  padding: 2px 6px; /* 增加内边距，使代码更加突出 */
-  border-radius: 4px; /* 为代码块添加圆角 */
-  font-family: $font-family-monospace; /* 设置字体为等宽字体 */
-  font-size: 0.9em;
-}
-
-/* 标题样式 */
-h1 {
-  color: $theme-primary-dark;
-  font-family: $font-montserrat;
-  font-size: 2.5rem;
-  font-weight: 700;
-  margin-bottom: 1rem;
-}
-
-h2 {
-  color: $theme-primary-dark;
-  font-family: $font-montserrat;
-  font-size: 2rem;
-  font-weight: 600;
-  margin-bottom: 0.8rem;
-}
-
-h3 {
-  color: $theme-primary;
-  font-family: $font-montserrat;
-  font-size: 1.5rem;
-  font-weight: 600;
-  margin-bottom: 0.6rem;
-}
-
-h4 {
-  color: $theme-primary;
-  font-family: $font-montserrat;
-  font-size: 1.2rem;
-  font-weight: 600;
-  margin-bottom: 0.4rem;
-}
-
-/* 代码块和推送样式 */
-.render-commit-push {
-  padding: 0.5em 0.5em 0em 3em;
-  margin-top: 5px;
-  margin-bottom: 5px;
-  background: #f8f8f8 5px center/3em no-repeat;
-  border-top: 1px solid #5B888C;
-  border-bottom: 1px solid #5B888C;
-  background-size: 2em;
-  background-position: 0.5em 0.5em;
-}
-
-.pull {
-  padding: 0.5em 0.5em 0em 3em;
-  margin-top: 5px;
-  margin-bottom: 5px;
-  background: #f8f8f8 5px center/3em no-repeat;
-  border-top: 1px solid #E0A890;
-  border-bottom: 1px solid #E0A890;
-  background-size: 1em;
-  background-position: 1em 0.5em;
-}
-
-/* 容器样式 */
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 20px;
-}
-
-/* 卡片样式 */
-.card {
-  background-color: white;
-  border-radius: 8px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  padding: 20px;
-  margin-bottom: 30px;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
-}
-
-/* 个人信息卡片 */
+/* Strip all card boxes purely via CSS while keeping qmd untouched */
+.card,
 .profile-card {
-  text-align: center;
-  padding: 40px 20px;
-  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
-  border-radius: 12px;
-  margin-bottom: 40px;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 0 2.6rem 0 !important;
 }
 
-/* 按钮样式 */
-.btn {
-  display: inline-block;
-  padding: 10px 20px;
-  border-radius: 4px;
-  font-weight: 600;
-  text-align: center;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  border: none;
+/* ================= FIXED LEFT SIDEBAR (FROM _includes/sidebar.html) ================= */
+
+#academic-sidebar {
+  position: fixed;
+  top: 0;
+  left: max(0px, calc(50vw - 620px));
+  width: 260px;
+  height: 100vh;
+  padding: 3.2rem 2rem 2.4rem 2rem;
+  border-right: 1px solid #eaeef4;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-y: auto;
+  z-index: 40;
 }
 
-.btn-primary {
-  background-color: $theme-primary;
-  color: white;
+.sb-avatar {
+  width: 92px;
+  height: 92px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 1rem;
+  display: block;
 }
 
-.btn-primary:hover {
-  background-color: $theme-primary-dark;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+.sb-name {
+  font-family: $font-display;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  margin-bottom: 0.3rem;
 }
 
-/* 导航栏样式增强 */
-.navbar {
-  padding: 10px 0;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+.sb-affil {
+  font-size: 0.86rem;
+  color: #64748b;
+  line-height: 1.5;
+  margin-bottom: 0.65rem;
 }
 
-.navbar a {
-  color: #f0f4ff !important;
-  font-weight: 500;
-  transition: color 0.3s ease;
-  padding: 8px 12px !important;
+.sb-keywords {
+  font-family: $font-mono;
+  font-size: 0.73rem;
+  color: #0284c7;
+  line-height: 1.55;
+  margin-bottom: 1.35rem;
 }
 
-.navbar a:hover {
-  color: white !important;
-  background-color: rgba(255, 255, 255, 0.1) !important;
-  border-radius: 4px;
+/* Page Switcher Tabs (CV/Home vs Projects) */
+.sb-pages {
+  display: flex;
+  gap: 0.45rem;
+  margin-bottom: 1.35rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid #f1f5f9;
 }
 
-/* 导航栏下拉菜单 */
-.navbar .dropdown-menu {
-  background-color: white;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  margin-top: 8px;
-}
-
-.navbar .dropdown-item {
-  color: #333 !important;
-  padding: 10px 16px;
-  transition: all 0.3s ease;
-}
-
-.navbar .dropdown-item:hover {
-  color: $theme-primary !important;
-  background-color: #f8f9fa !important;
-}
-
-/* 页脚样式 */
-.page-footer {
-  background-color: $theme-neutral-800;
-  color: white;
-  padding: 30px 0;
-  margin-top: 60px;
-}
-
-/* 响应式设计增强 */
-@media (max-width: 768px) {
-  .profile-card {
-    padding: 30px 15px;
-  }
-  
-  h1 {
-    font-size: 2rem;
-  }
-  
-  h2 {
-    font-size: 1.5rem;
-  }
-  
-  h3 {
-    font-size: 1.2rem;
-  }
-  
-  .card {
-    padding: 15px;
-  }
-}
-
-/* 动画效果 */
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.fade-in {
-  animation: fadeIn 0.6s ease forwards;
-}
-
-/* 延迟动画 */
-.delay-1 {
-  animation-delay: 0.2s;
-}
-
-.delay-2 {
-  animation-delay: 0.4s;
-}
-
-.delay-3 {
-  animation-delay: 0.6s;
-}
-
-/* 右侧目录（TOC）—— 紧凑排版 */
-#TOC {
+.sb-pages a {
   font-size: 0.8rem;
-  line-height: 2.5;  /* 加大行间距 */
+  font-weight: 500;
+  color: #475569;
+  padding: 0.24rem 0.68rem;
+  border-radius: 6px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  text-decoration: none !important;
+  transition: all 0.15s ease;
 }
 
-#TOC .nav-link {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  color: $theme-neutral-600;
-  transition: color 0.2s ease;
-  padding: 6px 6px;  /* 加大垂直内边距 */
-  border-left: 2px solid transparent;
+.sb-pages a:hover,
+.sb-pages a.active {
+  color: #0284c7;
+  background: #f0f9ff;
+  border-color: #bae6fd;
+  font-weight: 600;
 }
 
-#TOC .nav-link:hover,
-#TOC .nav-link.active {
-  color: $theme-primary;
-  border-left-color: $theme-primary;
-  background: none;
+/* Dynamic Section Anchor Nav */
+.sb-toc {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.sb-toc a {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.32rem 0;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #64748b;
+  text-decoration: none !important;
+  transition: color 0.15s ease;
+}
+
+.sb-toc a::before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 1px;
+  background-color: #cbd5e1;
+  transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.sb-toc a:hover,
+.sb-toc a.active {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.sb-toc a:hover::before,
+.sb-toc a.active::before {
+  width: 26px;
+  height: 1.5px;
+  background-color: #0284c7;
+}
+
+.sb-bottom {
+  padding-top: 1.25rem;
+  border-top: 1px solid #f1f5f9;
+  font-size: 0.8rem;
+}
+
+.sb-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-bottom: 0.65rem;
+}
+
+.sb-contacts a {
+  color: #475569;
+  font-weight: 500;
   text-decoration: none;
 }
 
-/* 拉宽右侧目录整栏，不动主内容区 */
-#quarto-margin-sidebar {
-  width: 400px !important;
-  flex: 0 0 400px !important;
+.sb-contacts a:hover {
+  color: #0284c7;
+  text-decoration: underline;
 }
 
-#TOC ul {
-  padding-left: 0.8rem;
-  margin-top: 0.2rem;
-  margin-bottom: 0.2rem;
+.sb-lang {
+  font-family: $font-mono;
+  font-size: 0.75rem;
+  color: #475569;
 }
 
-#TOC li {
-  padding-top: 0;
-  padding-bottom: 0;
-  margin: 0;
-  list-style: none;
+.sb-lang a {
+  color: #0284c7;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ================= RIGHT MAIN MARKDOWN CANVAS (OVERRIDE QUARTO GRID) ================= */
+
+/* Critical: neutralize Quarto's narrow CSS grid so content NEVER collapses */
+#quarto-content,
+#quarto-content.quarto-container,
+#quarto-content.page-columns {
+  display: block !important;
+  width: auto !important;
+  max-width: 880px !important;
+  margin-left: calc(max(0px, calc(50vw - 620px)) + 260px) !important;
+  margin-right: auto !important;
+  padding: 3.4rem 3.8rem 5rem 3.8rem !important;
+}
+
+main.content,
+main#quarto-document-content,
+.page-columns .content {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* ================= BORDERLESS MARKDOWN TYPOGRAPHY (ZERO CARDS) ================= */
+
+section.level2 {
+  margin-bottom: 3rem;
+  scroll-margin-top: 2rem;
+}
+
+/* # / ## Major Section Heading (High Recognition, Zero Card Box) */
+#quarto-content h1,
+#quarto-content h2 {
+  position: relative;
+  font-family: $font-display;
+  font-size: 1.58rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: #0f172a;
+  padding-left: 0.85rem;
+  padding-bottom: 0.52rem;
+  border-left: 4px solid #0284c7;
+  border-bottom: 1.5px solid #e2e8f0;
+  margin-top: 2.8rem;
+  margin-bottom: 1.35rem;
+  line-height: 1.3;
+}
+
+#quarto-content h1:first-child,
+.profile-card h1 {
+  margin-top: 0;
+}
+
+/* ### Subsection / Item Heading (Distinct from both H2 and body text) */
+#quarto-content h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-family: $font-display;
+  font-size: 1.22rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  line-height: 1.4;
+  margin: 1.55rem 0 0.5rem 0;
+}
+
+#quarto-content h3::before {
+  content: "";
+  display: inline-block;
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 1.5px;
+  background-color: #0284c7;
+  transform: translateY(-2px);
+}
+
+/* Subtitle line written in Markdown italics right below ###: *2026.06 – 2026.09 | 算法策略实习生* */
+section.level3 > p:first-of-type > em:only-child {
+  font-style: normal;
+  font-family: $font-mono;
+  font-size: 0.8rem;
+  color: #64748b;
+  display: inline-block;
+  margin-bottom: 0.15rem;
+}
+
+main.content p {
+  margin: 0 0 0.65rem 0;
+  color: #334155;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+main.content ul, main.content ol {
+  margin: 0.35rem 0 0.5rem 0;
+  padding-left: 1.2rem;
+}
+
+main.content li {
+  margin-bottom: 0.32rem;
+  color: #334155;
+  line-height: 1.7;
+}
+
+main.content strong {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+main.content code {
+  font-family: $font-mono;
+  font-size: 0.84em;
+  color: #0369a1;
+  background: #f0f9ff;
+  border: 1px solid #e0f2fe;
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+/* Images inside Markdown columns / projects: crisp dark rounded frame, no cropping */
+#quarto-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1.8px solid #1e293b;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
+  background-color: #ffffff;
+  display: block;
+  margin: 0.75rem 0 1.2rem 0;
+}
+
+#quarto-content .columns img {
+  width: auto;
+  max-width: 100%;
+  max-height: 185px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  align-items: center;
+  margin: 0.75rem 0 1.15rem 0;
+}
+
+.columns > .column {
+  min-width: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 900px) {
+  #academic-sidebar {
+    position: relative;
+    left: 0;
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 1.8rem 1.4rem 1.4rem;
+  }
+  .sb-toc {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    margin-bottom: 0.8rem;
+  }
+  .sb-toc a::before {
+    display: none;
+  }
+  #quarto-content,
+  #quarto-content.quarto-container,
+  #quarto-content.page-columns {
+    margin-left: 0 !important;
+    padding: 1.8rem 1.4rem 3.5rem !important;
+  }
 }

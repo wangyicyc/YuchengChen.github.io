@@ -82,19 +82,49 @@ Born in December 2003. Graduated with a B.Eng. in Mechanical Design, Manufacturi
 - Learns a dynamics-independent arrival-cost field directly from depth images (decoupling global navigation cost from local obstacle cost), converting constrained time-optimal trajectory optimization into unconstrained DDP.
 - Achieves up to 5.8× faster planning and 3× shorter arrival time than constrained DDP (AL-HOP) in unknown cluttered scenes, with zero-shot transfer from double-integrator to quadrotor dynamics.
 
+![](images/navcoc_teaser.png){width=72%}
+
 ### CATO-MILP: Mixed-Integer Linear Programs for Contact-Aided Time-Optimal Trajectory Planning
 **First Author**｜*Under Review at ICRA 2027*  
 - Investigates contact-aided time-optimal planning where a robot actively makes contact with obstacles to rebound and redirect velocity with minimal deceleration.
 - Formulates switched contact dynamics in a Mixed-Integer Linear Program (MILP) with an exact discrete-time spring contact model, reducing arrival time by 10.9%–17.1% on a flat quadrotor and 7.1%–9.4% on a double integrator over collision-free planning.
 
+![](images/cato_teaser.png){width=72%}
+
 ### Decentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments
 **First Author**｜*Under Review at Autonomous Robots*  
 - Proposes a unified distributed exploration framework for unknown dynamic environments, integrating Bayesian filtering, time-decaying ergodic metrics, probabilistic connectivity, and an iLQR solver.
 
+![](images/iDMED.gif){width=76%}
+
 ## Project Experience
+
+:::: {.columns}
+::: {.column width="30%"}
+![](images/acmpc.gif)
+:::
+::: {.column width="66%"}
 - **Adaptive MPC Controller Based on Reinforcement Learning (PPO)** (*Project Leader*, 2025.12 – 2026.03): Integrated a C++ differentiable MPC controller with PPO Actor-Critic training in PyTorch to adaptively tune MPC cost weights under localization disturbances.
+:::
+::::
+
+:::: {.columns}
+::: {.column width="30%"}
+![](images/Fuzzy_PID.gif)
+:::
+::: {.column width="66%"}
 - **Wind-Disturbed UAV Target Search and Delivery** (*Project Leader*, 2024.05 – 2024.10): Implemented C++ Fuzzy PID control, VFH + B-spline path planning, and Kalman/low-pass filtering for autonomous outdoor payload delivery under wind disturbances.
+:::
+::::
+
+:::: {.columns}
+::: {.column width="30%"}
+![](images/EGO-Planner.gif)
+:::
+::: {.column width="66%"}
 - **Obstacle Forest Express Delivery UAV** (*Project Leader*, 2023.10 – 2024.05): Deployed ROS-based FAST-LIO localization, Ego-Planner, and an online C++ MPC tracker for indoor obstacle-forest and 80cm narrow-corridor delivery.
+:::
+::::
 
 :::
 

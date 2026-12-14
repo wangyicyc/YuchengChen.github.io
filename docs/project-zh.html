@@ -24,7 +24,6 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
@@ -38,16 +37,16 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-d7fcc3ff7e490f12cb1c45aad4d93599.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-f522a152f1a44ea7cfc7624fcaf32fa7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-cd6925ee81ca839e943fcb66daeeebf1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
+  "location": "sidebar",
   "copy-button": false,
   "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
+  "panel-placement": "start",
+  "type": "textbox",
   "limit": 50,
   "keyboard-shortcut": [
     "f",
@@ -69,7 +68,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script src="scripts/language-switcher.js"></script>
+<script src="scripts/language-switcher.js" defer=""></script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
@@ -103,88 +102,46 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="quarto-light">
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
-      <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./images/site-logo.png" alt="Yucheng Chen" class="navbar-logo light-content">
-    <img src="./images/site-logo.png" alt="Yucheng Chen" class="navbar-logo dark-content">
-    </a>
-    <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Yucheng Chen</span>
-    </a>
-  </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-  <span class="navbar-toggler-icon"></span>
-</button>
-          <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./resume.html"> 
-<span class="menu-text">Resume</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./project.html"> 
-<span class="menu-text">Project</span></a>
-  </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-language" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Language</span>
-    </a>
-    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-language">    
-        <li>
-    <a class="dropdown-item" href="./resume.html">
- <span class="dropdown-text">English</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./resume-zh.html">
- <span class="dropdown-text">中文</span></a>
-  </li>  
-    </ul>
-  </li>
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com"> <i class="bi bi-github" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="mailto:wangyi1113795069@163.com"> <i class="bi bi-envelope" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-</ul>
-          </div> <!-- /navcollapse -->
-            <div class="quarto-navbar-tools">
-</div>
-      </div> <!-- /container-fluid -->
-    </nav>
-</header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#navcoc基于神经导航代价场的无约束时间最优控制rss-2027-在投" id="toc-navcoc基于神经导航代价场的无约束时间最优控制rss-2027-在投" class="nav-link active" data-scroll-target="#navcoc基于神经导航代价场的无约束时间最优控制rss-2027-在投">NavCOC：基于神经导航代价场的无约束时间最优控制（RSS 2027 在投）</a></li>
-  <li><a href="#cato-milp面向接触辅助时间最优轨迹规划的混合整数线性规划icra-2027-在投" id="toc-cato-milp面向接触辅助时间最优轨迹规划的混合整数线性规划icra-2027-在投" class="nav-link" data-scroll-target="#cato-milp面向接触辅助时间最优轨迹规划的混合整数线性规划icra-2027-在投">CATO-MILP：面向接触辅助时间最优轨迹规划的混合整数线性规划（ICRA 2027 在投）</a></li>
-  <li><a href="#基于强化学习ppo的自适应mpc控制器" id="toc-基于强化学习ppo的自适应mpc控制器" class="nav-link" data-scroll-target="#基于强化学习ppo的自适应mpc控制器">基于强化学习(PPO)的自适应MPC控制器</a></li>
-  <li><a href="#未知动态环境下的分布式多机器人遍历规划探索autonomous-robots-在投" id="toc-未知动态环境下的分布式多机器人遍历规划探索autonomous-robots-在投" class="nav-link" data-scroll-target="#未知动态环境下的分布式多机器人遍历规划探索autonomous-robots-在投">未知动态环境下的分布式多机器人遍历规划探索（Autonomous Robots 在投）</a></li>
-  <li><a href="#风扰动下无人机目标搜索与物资投放" id="toc-风扰动下无人机目标搜索与物资投放" class="nav-link" data-scroll-target="#风扰动下无人机目标搜索与物资投放">风扰动下无人机目标搜索与物资投放</a></li>
-  <li><a href="#第三届高校智能机器人创意大赛---无人机-a-组竞赛" id="toc-第三届高校智能机器人创意大赛---无人机-a-组竞赛" class="nav-link" data-scroll-target="#第三届高校智能机器人创意大赛---无人机-a-组竞赛">第三届高校智能机器人创意大赛 - 无人机 A 组竞赛</a></li>
-  <li><a href="#障碍物森林中的快递无人机" id="toc-障碍物森林中的快递无人机" class="nav-link" data-scroll-target="#障碍物森林中的快递无人机">障碍物森林中的快递无人机</a></li>
-  </ul>
-<div class="toc-actions"><ul><li><a href="https://wangyicyc.github.io/YuchengChen.github.io/edit/main/project-zh.qmd" class="toc-action"><i class="bi bi-git"></i>Edit this page</a></li><li><a href="https://wangyicyc.github.io/YuchengChen.github.io/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content page-columns page-full column-page" id="quarto-document-content">
+<aside id="academic-sidebar" aria-label="Profile Sidebar">
+  <div class="sb-top">
+    <a href="./resume-zh.html" class="sb-avatar-link" id="sb-home-link">
+      <img src="images/yuchengchen_2025.jpg" alt="Yucheng Chen" class="sb-avatar">
+    </a>
+    <div class="sb-name" id="sb-name">陈宇城</div>
+    <div class="sb-affil" id="sb-affil">上海交通大学<br>控制科学与工程 · 硕士在读</div>
+    <div class="sb-keywords">Optimal Control · RL<br>Flow Matching · Planning</div>
+
+    <div class="sb-pages" id="sb-pages">
+      <a href="./resume-zh.html" data-page="resume">简历</a>
+      <a href="./project-zh.html" data-page="project">项目</a>
+    </div>
+
+    <nav class="sb-toc" id="sb-toc" aria-label="Section Navigation">
+      <!-- Auto-populated from Markdown ## headings -->
+    </nav>
+  </div>
+
+  <div class="sb-bottom">
+    <div class="sb-contacts">
+      <a href="mailto:Yucheng__Chen@163.com">Email</a>
+      <a href="https://github.com/wangyicyc" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.zhihu.com/people/chen-yu-cheng-67-47" target="_blank" rel="noopener" id="sb-zhihu">知乎</a>
+    </div>
+    <div class="sb-lang" id="sb-lang">
+      <!-- Auto-populated EN / 中文 toggle -->
+    </div>
+  </div>
+</aside>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -193,7 +150,7 @@ window.Quarto = {
 
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page">
 
     
   
@@ -208,7 +165,7 @@ window.Quarto = {
 <section id="navcoc基于神经导航代价场的无约束时间最优控制rss-2027-在投" class="level2 card fade-in delay-1">
 <h2 class="anchored" data-anchor-id="navcoc基于神经导航代价场的无约束时间最优控制rss-2027-在投">NavCOC：基于神经导航代价场的无约束时间最优控制（RSS 2027 在投）</h2>
 <p><strong>第一作者</strong>｜ 2026.09 – 至今<br>
-<strong>项目描述：</strong> 面向未知杂乱环境的在线时间最优导航框架。通过将非凸避障约束折叠进与动力学无关的 <span class="math inline">\(C^2\)</span> 连续到达代价场，将带约束的轨迹优化问题转化为无约束微分动态规划（DDP）求解。</p>
+<img src="images/navcoc_teaser.png" class="img-fluid" style="width:75.0%" alt="NavCOC 概念示意"> <strong>项目描述：</strong> 面向未知杂乱环境的在线时间最优导航框架。通过将非凸避障约束折叠进与动力学无关的 <span class="math inline">\(C^2\)</span> 连续到达代价场，将带约束的轨迹优化问题转化为无约束微分动态规划（DDP）求解。</p>
 <p><strong>主要贡献：</strong><br>
 1. <strong>遮挡感知的代价推断</strong>：将点云等稀疏观测转化为深度图，提取可见自由空间与遮挡边界信息，使网络理解真实几何结构并对被遮挡的未观测区域推断可靠的到达代价。<br>
 2. <strong>双头解耦的安全保障</strong>：将平滑全局导航代价与高代价局部障碍物势垒分开预测并相加（<span class="math inline">\(J_{\text{total}} = J_{\text{nav}} + J_{\text{obs}}\)</span>），将高障碍物代价隔离在局部，避免污染自由空间的导航梯度。<br>
@@ -218,7 +175,7 @@ window.Quarto = {
 <section id="cato-milp面向接触辅助时间最优轨迹规划的混合整数线性规划icra-2027-在投" class="level2 card fade-in delay-1">
 <h2 class="anchored" data-anchor-id="cato-milp面向接触辅助时间最优轨迹规划的混合整数线性规划icra-2027-在投">CATO-MILP：面向接触辅助时间最优轨迹规划的混合整数线性规划（ICRA 2027 在投）</h2>
 <p><strong>第一作者</strong>｜ 2026.06 – 2026.10<br>
-<strong>项目描述：</strong> 研究障碍物环境下的时间最优轨迹规划问题。不同于传统完全避障的思路，允许机器人主动与障碍物表面发生接触并反弹，以极小的减速代价快速改变速度方向。</p>
+<img src="images/cato_teaser.png" class="img-fluid" style="width:75.0%" alt="CATO-MILP 接触辅助规划示意"> <strong>项目描述：</strong> 研究障碍物环境下的时间最优轨迹规划问题。不同于传统完全避障的思路，允许机器人主动与障碍物表面发生接触并反弹，以极小的减速代价快速改变速度方向。</p>
 <p><strong>主要贡献：</strong><br>
 1. <strong>混合整数接触建模</strong>：在离散时间点上建立了接触激活与切换动力学的混合整数线性规划（MILP）统一框架。<br>
 2. <strong>精确离散弹簧接触动力学</strong>：推导了离散时间线性动力学模型，在时间步之间精确刻画线性变化的弹簧接触力。<br>
@@ -702,19 +659,6 @@ window.Quarto = {
   });
   </script>
 </div> <!-- /content -->
-<footer class="footer">
-  <div class="nav-footer">
-    <div class="nav-footer-left">
-<p>© 2026 Yucheng Chen<br> All rights reserved</p>
-</div>   
-    <div class="nav-footer-center">
-      &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://wangyicyc.github.io/YuchengChen.github.io/edit/main/project-zh.qmd" class="toc-action"><i class="bi bi-git"></i>Edit this page</a></li><li><a href="https://wangyicyc.github.io/YuchengChen.github.io/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
-    <div class="nav-footer-right">
-<p>Made with <a href="https://quarto.org/">Quarto</a><br></p>
-</div>
-  </div>
-</footer>
 
 
 

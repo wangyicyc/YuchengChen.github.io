@@ -4,6 +4,7 @@ title: "Project Outcome Presentation"
 ::: {.card .fade-in .delay-1}
 ## NavCOC: Navigation-Cost-Guided Optimal Control (Under Review at RSS 2027)
 **First Author**｜ 2026.09 – Present  
+![NavCOC Overview](images/navcoc_teaser.png){width=75%}
 **Project Description:**  
 A neuro-symbolic online planning framework for time-critical navigation in unknown cluttered environments. By folding non-convex collision constraints into a learned, dynamics-independent $C^2$ arrival-cost field, NavCOC converts constrained trajectory optimization into unconstrained Differential Dynamic Programming (DDP).  
 
@@ -18,6 +19,7 @@ A neuro-symbolic online planning framework for time-critical navigation in unkno
 ::: {.card .fade-in .delay-1}
 ## CATO-MILP: Mixed-Integer Linear Programs for Contact-Aided Time-Optimal Trajectory Planning (Under Review at ICRA 2027)
 **First Author**｜ 2026.06 – 2026.10  
+![CATO-MILP Concept](images/cato_teaser.png){width=75%}
 **Project Description:**  
 Addresses time-optimal trajectory planning among obstacles by allowing the robot to actively make contact with obstacle surfaces to rebound and redirect its velocity with minimal deceleration, rather than strictly avoiding all obstacles.  
 

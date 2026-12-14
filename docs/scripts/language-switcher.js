@@ -1,89 +1,87 @@
-// Language switcher functionality
-(function() {
-  // Set the default language based on the current page
-  function setDefaultLanguage() {
-    const currentPath = window.location.pathname;
-    let currentLang = 'en'; // Default to English
-    
-    // Check if current page is Chinese
-    if (currentPath.includes('-zh.')) {
-      currentLang = 'zh';
+// Auto-configure sidebar language, page links, and dynamic Markdown H2 TOC
+(function () {
+  function initAcademicLayout() {
+    const path = window.location.pathname;
+    const file = path.split('/').pop() || 'index.html';
+    const isZh = file.includes('-zh') || document.documentElement.lang.startsWith('zh');
+
+    // 1. Localize profile text & page tabs
+    const nameEl = document.getElementById('sb-name');
+    const affilEl = document.getElementById('sb-affil');
+    const homeLink = document.getElementById('sb-home-link');
+    const zhihuEl = document.getElementById('sb-zhihu');
+    const pagesEl = document.getElementById('sb-pages');
+    const langEl = document.getElementById('sb-lang');
+
+    if (nameEl) nameEl.textContent = isZh ? '陈宇城' : 'Yucheng Chen';
+    if (affilEl) {
+      affilEl.innerHTML = isZh
+        ? '上海交通大学<br>控制科学与工程 · 硕士在读'
+        : 'Shanghai Jiao Tong Univ.<br>M.S. in Control Science &amp; Eng.';
     }
-    
-    localStorage.setItem('preferredLanguage', currentLang);
-    updateNavigationLinks(currentLang);
-    updateNavigationText(currentLang);
-  }
-  
-  // Update navigation links based on selected language
-  function updateNavigationLinks(lang) {
-    // Find resume link by menu-text content
-    const resumeMenuText = document.querySelector('.menu-text');
-    if (resumeMenuText && resumeMenuText.textContent.trim() === 'Resume') {
-      const resumeLink = resumeMenuText.closest('a');
-      if (resumeLink) {
-        resumeLink.href = lang === 'zh' ? './resume-zh.html' : './resume.html';
+    if (homeLink) homeLink.setAttribute('href', isZh ? './resume-zh.html' : './resume.html');
+    if (zhihuEl) zhihuEl.textContent = isZh ? '知乎' : 'Zhihu';
+
+    const isProject = file.startsWith('project');
+    if (pagesEl) {
+      const resumeHref = isZh ? './resume-zh.html' : './resume.html';
+      const projHref = isZh ? './project-zh.html' : './project.html';
+      pagesEl.innerHTML =
+        `<a href="${resumeHref}" class="${!isProject ? 'active' : ''}">${isZh ? '简历 / 主页' : 'CV / Home'}</a>` +
+        `<a href="${projHref}" class="${isProject ? 'active' : ''}">${isZh ? '项目演示' : 'Projects'}</a>`;
+    }
+
+    // Counterpart URL for EN <-> 中文 switch
+    if (langEl) {
+      let targetFile = 'resume-zh.html';
+      if (isZh) {
+        targetFile = file.replace('-zh.html', '.html');
+        if (targetFile === file) targetFile = 'resume.html';
+        langEl.innerHTML = `<strong>中文</strong> &nbsp;/&nbsp; <a href="./${targetFile}">English</a>`;
+      } else {
+        targetFile = file.endsWith('.html') ? file.replace('.html', '-zh.html') : 'resume-zh.html';
+        langEl.innerHTML = `<a href="./${targetFile}">中文</a> &nbsp;/&nbsp; <strong>English</strong>`;
       }
     }
-    
-    // Find project link by menu-text content
-    const menuTexts = document.querySelectorAll('.menu-text');
-    menuTexts.forEach(menuText => {
-      if (menuText.textContent.trim() === 'Project') {
-        const projectLink = menuText.closest('a');
-        if (projectLink) {
-          projectLink.href = lang === 'zh' ? './project-zh.html' : './project.html';
-        }
-      }
+
+    // 2. Auto-build anchor navigation from Markdown # / ## headings
+    const tocEl = document.getElementById('sb-toc');
+    const headings = Array.from(
+      document.querySelectorAll('#quarto-content h1, #quarto-content h2')
+    ).filter((h) => !h.closest('#title-block-header'));
+    if (!tocEl || !headings.length) return;
+
+    const links = headings.map((h2, idx) => {
+      const sec = h2.closest('section');
+      const id = (sec && sec.id) || h2.id || `sec-${idx}`;
+      if (!h2.id && !sec) h2.id = id;
+      const a = document.createElement('a');
+      a.href = `#${id}`;
+      a.textContent = h2.textContent.trim();
+      if (idx === 0) a.classList.add('active');
+      tocEl.appendChild(a);
+      return { a, target: sec || h2 };
     });
+
+    // 3. Scroll-spy active highlight
+    function onScroll() {
+      const y = window.scrollY + 130;
+      let activeIdx = 0;
+      links.forEach((item, idx) => {
+        if (item.target.offsetTop <= y) activeIdx = idx;
+      });
+      links.forEach((item, idx) => {
+        item.a.classList.toggle('active', idx === activeIdx);
+      });
+    }
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
   }
-  
-  // Update navigation text based on selected language
-  function updateNavigationText(lang) {
-    // Find and update resume link text
-    const menuTexts = document.querySelectorAll('.menu-text');
-    menuTexts.forEach(menuText => {
-      if (menuText.textContent.trim() === 'Resume' || menuText.textContent.trim() === '简历') {
-        menuText.textContent = lang === 'zh' ? '简历' : 'Resume';
-      } else if (menuText.textContent.trim() === 'Project' || menuText.textContent.trim() === '项目') {
-        menuText.textContent = lang === 'zh' ? '项目' : 'Project';
-      } else if (menuText.textContent.trim() === 'Language' || menuText.textContent.trim() === '语言') {
-        menuText.textContent = lang === 'zh' ? '语言' : 'Language';
-      }
-    });
-  }
-  
-  // Add click event listeners to language menu items
-  function setupLanguageMenu() {
-    // Find language dropdown items
-    const dropdownTexts = document.querySelectorAll('.dropdown-text');
-    dropdownTexts.forEach(dropdownText => {
-      if (dropdownText.textContent.trim() === 'English') {
-        const englishOption = dropdownText.closest('a');
-        if (englishOption) {
-          englishOption.addEventListener('click', function(e) {
-            localStorage.setItem('preferredLanguage', 'en');
-          });
-        }
-      } else if (dropdownText.textContent.trim() === '中文') {
-        const chineseOption = dropdownText.closest('a');
-        if (chineseOption) {
-          chineseOption.addEventListener('click', function(e) {
-            localStorage.setItem('preferredLanguage', 'zh');
-          });
-        }
-      }
-    });
-  }
-  
-  // Initialize language switcher when DOM is loaded
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function() {
-      setDefaultLanguage();
-      setupLanguageMenu();
-    });
+    document.addEventListener('DOMContentLoaded', initAcademicLayout);
   } else {
-    setDefaultLanguage();
-    setupLanguageMenu();
+    initAcademicLayout();
   }
 })();

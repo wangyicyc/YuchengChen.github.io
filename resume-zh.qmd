@@ -79,20 +79,56 @@ about:
 
 - 提出一种新的 navigation 方法，从机器人局部观测直接学习 cost field，将带非凸约束的时间最优轨迹规划问题转化为无约束问题求解。  
 
+![](images/navcoc_teaser.png){width=82%}
+
 ### CATO-MILP: Mixed-Integer Linear Programs for Contact-Aided Time-Optimal Trajectory Planning
 **第一作者**｜*ICRA 2027 在投*  
 
 - 研究接触辅助时间最优轨迹规划，允许机器人主动与障碍物表面发生接触并反弹，以极小减速代价快速改变速度方向。  
+
+![](images/cato_teaser.png){width=82%}
 
 ### Decentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments
 **第一作者**｜*Autonomous Robots 在投*  
 
 - 针对未知动态环境下的分布式多机器人探索问题，提出融合贝叶斯滤波、时间衰减遍历指标、概率连通性约束与 iLQR 求解器的统一规划框架。
 
+![](images/iDMED.gif){width=82%}
+
 ## 主要项目经历
-- **基于强化学习（PPO）的自适应 MPC 控制器**（项目负责人，2025.12 – 2026.03）：将 C++ 可微分 MPC 控制器接入 PyTorch PPO 训练流程，自适应调整 MPC 代价函数以提升定位受干扰时的飞行鲁棒性。
-- **风扰动下无人机目标搜索与物资投放**（项目负责人，2024.05 – 2024.10）：在 C++ 中实现模糊 PID 控制、VFH + B 样条路径规划与卡尔曼滤波，完成室外风扰动环境下的自主起降、侦察与投递。
-- **障碍物森林中的快递无人机**（项目负责人，2023.10 – 2024.05）：基于 ROS 部署 FAST-LIO 定位、Ego-Planner 规划与 C++ 在线 MPC 跟踪控制，完成室内障碍森林与 80cm 窄道穿越投放任务。
+
+:::: {.columns}
+::: {.column width="30%"}
+![](images/acmpc.gif)
+:::
+::: {.column width="66%"}
+- **基于强化学习（PPO）的自适应 MPC 控制器**
+  - 项目负责人，2025.12 – 2026.03：
+  - 将 C++ 可微分 MPC 控制器接入 PyTorch PPO 训练流程，自适应调整 MPC 代价函数以提升定位受干扰时的飞行鲁棒性。
+:::
+::::
+
+:::: {.columns}
+::: {.column width="30%"}
+![](images/Fuzzy_PID.gif)
+:::
+::: {.column width="66%"}
+- **风扰动下无人机目标搜索与物资投放**
+  - 项目负责人，2024.05 – 2024.10：
+  - 在 C++ 中实现模糊 PID 控制、VFH + B 样条路径规划与卡尔曼滤波，完成室外风扰动环境下的自主起降、侦察与投递。
+:::
+::::
+
+:::: {.columns}
+::: {.column width="30%"}
+![](images/EGO-Planner.gif)
+:::
+::: {.column width="66%"}
+- **障碍物森林中的快递无人机**
+  - 项目负责人，2023.10 – 2024.05：
+  - 基于 ROS 部署 FAST-LIO 定位、Ego-Planner 规划与 C++ 在线 MPC 跟踪控制，完成室内障碍森林与 80cm 窄道穿越投放任务。
+:::
+::::
 
 :::
 
