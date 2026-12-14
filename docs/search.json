@@ -32,7 +32,7 @@
     "href": "resume-zh.html#科研经历",
     "title": "个人简历",
     "section": "科研经历",
-    "text": "科研经历\n\nNavCOC: Navigation-Cost-Guided Optimal Control for Online Time-Optimal Navigation\n第一作者｜RSS 2027 在投\n\n提出一种新的 navigation 方法，从机器人局部观测直接学习 cost field，将带非凸约束的时间最优轨迹规划问题转化为无约束问题求解。\n\n\n\n\nCATO-MILP: Mixed-Integer Linear Programs for Contact-Aided Time-Optimal Trajectory Planning\n第一作者｜ICRA 2027 在投\n\n研究接触辅助时间最优轨迹规划，允许机器人主动与障碍物表面发生接触并反弹，以极小减速代价快速改变速度方向。\n\n\n\n\nDecentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments\n第一作者｜Autonomous Robots 在投\n\n针对未知动态环境下的分布式多机器人探索问题，提出融合贝叶斯滤波、时间衰减遍历指标、概率连通性约束与 iLQR 求解器的统一规划框架。"
+    "text": "科研经历\n\nNavCOC: Navigation-Cost-Guided Optimal Control for Online Time-Optimal Navigation\n第一作者｜RSS 2027 在投\n\n提出一种新的 navigation 方法，从机器人局部观测直接学习 cost field，将带非凸约束的时间最优轨迹规划问题转化为无约束问题求解。\n\n\n\n\nCATO-MILP: Mixed-Integer Linear Programs for Contact-Aided Time-Optimal Trajectory Planning\n第一作者｜ICRA 2027 在投\n\n研究接触辅助时间最优轨迹规划，允许机器人主动与障碍物表面发生接触并反弹，以极小减速代价快速改变速度方向。\n\n\n\n\nDecentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments\n第一作者｜Autonomous Robots 在投\n\n针对未知动态环境下的分布式多机器人探索问题，提出融合贝叶斯滤波、时间衰减遍历指标、概率连通性约束与 iLQR 求解器的统一规划框架。\n\n\nVideo"
   },
   {
     "objectID": "resume-zh.html#主要项目经历",
@@ -88,7 +88,7 @@
     "href": "project.html#decentralized-multi-robot-ergodic-planning-for-exploration-of-unknown-dynamic-environments-under-review-at-autonomous-robots",
     "title": "Project Outcome Presentation",
     "section": "Decentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments (Under Review at Autonomous Robots)",
-    "text": "Decentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments (Under Review at Autonomous Robots)\nFirst Author｜2025.09 – 2026.02\n\nProject Description:\nDeploying collaborative search of distributed robots: Within the framework of exhaustive search, a unified framework is proposed for addressing the two key points of unknown dynamic environment and distributed robots. It integrates:\n- Bayesian filter\n- Communication forwarding mechanism\n- Belief information based on truth and Bayesian estimation\n- Decaying ergodic metric with time information\n- Probabilistic connectivity - iLQR solver"
+    "text": "Decentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments (Under Review at Autonomous Robots)\nFirst Author｜2025.09 – 2026.02\n\n\n\nNumerical Simulation\n\n\nReal-Robot Experiment\nProject Description:\nDeploying collaborative search of distributed robots: Within the framework of exhaustive search, a unified framework is proposed for addressing the two key points of unknown dynamic environment and distributed robots. It integrates:\n- Bayesian filter\n- Communication forwarding mechanism\n- Belief information based on truth and Bayesian estimation\n- Decaying ergodic metric with time information\n- Probabilistic connectivity - iLQR solver"
   },
   {
     "objectID": "project.html#wind-disturbed-uav-target-search-delivery",
@@ -144,7 +144,7 @@
     "href": "project-zh.html#未知动态环境下的分布式多机器人遍历规划探索autonomous-robots-在投",
     "title": "项目成果展示",
     "section": "未知动态环境下的分布式多机器人遍历规划探索（Autonomous Robots 在投）",
-    "text": "未知动态环境下的分布式多机器人遍历规划探索（Autonomous Robots 在投）\n第一作者｜2025.09 – 2026.02\n\n项目描述： 在未知的动态环境中，通过两两局部通信实现分布式多机器人的遍历搜索规划问题。\n本人负责任务：\n1. 遍历搜索：部署基于频域分析的遍历搜索算法并利用iLQR求解，实现机器人对信息地图的探索。\n2. 滚动优化：机器人实时更新动态信息并融合(贝叶斯滤波)，基于实时与衰减的历史信息滚动优化。\n3. 分布式多机器人系统：将机器人间的连通性以概率形式引入路径规划器，优化多机器人建立连接交换各自局部信息，保障分布式机器人通信与协同问题。"
+    "text": "未知动态环境下的分布式多机器人遍历规划探索（Autonomous Robots 在投）\n第一作者｜2025.09 – 2026.02\n\n\n\n数值仿真演示\n\n\n真机实验演示\n项目描述： 在未知的动态环境中，通过两两局部通信实现分布式多机器人的遍历搜索规划问题。\n本人负责任务：\n1. 遍历搜索：部署基于频域分析的遍历搜索算法并利用iLQR求解，实现机器人对信息地图的探索。\n2. 滚动优化：机器人实时更新动态信息并融合(贝叶斯滤波)，基于实时与衰减的历史信息滚动优化。\n3. 分布式多机器人系统：将机器人间的连通性以概率形式引入路径规划器，优化多机器人建立连接交换各自局部信息，保障分布式机器人通信与协同问题。"
   },
   {
     "objectID": "project-zh.html#风扰动下无人机目标搜索与物资投放",
@@ -207,7 +207,7 @@
     "href": "resume.html#research-experience",
     "title": "Resume",
     "section": "Research Experience",
-    "text": "Research Experience\n\nNavCOC: Navigation-Cost-Guided Optimal Control for Online Time-Optimal Navigation\nFirst Author｜Under Review at RSS 2027\n- Learns a dynamics-independent arrival-cost field directly from depth images (decoupling global navigation cost from local obstacle cost), converting constrained time-optimal trajectory optimization into unconstrained DDP. - Achieves up to 5.8× faster planning and 3× shorter arrival time than constrained DDP (AL-HOP) in unknown cluttered scenes, with zero-shot transfer from double-integrator to quadrotor dynamics.\n\n\n\nCATO-MILP: Mixed-Integer Linear Programs for Contact-Aided Time-Optimal Trajectory Planning\nFirst Author｜Under Review at ICRA 2027\n- Investigates contact-aided time-optimal planning where a robot actively makes contact with obstacles to rebound and redirect velocity with minimal deceleration. - Formulates switched contact dynamics in a Mixed-Integer Linear Program (MILP) with an exact discrete-time spring contact model, reducing arrival time by 10.9%–17.1% on a flat quadrotor and 7.1%–9.4% on a double integrator over collision-free planning.\n\n\n\nDecentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments\nFirst Author｜Under Review at Autonomous Robots\n- Proposes a unified distributed exploration framework for unknown dynamic environments, integrating Bayesian filtering, time-decaying ergodic metrics, probabilistic connectivity, and an iLQR solver."
+    "text": "Research Experience\n\nNavCOC: Navigation-Cost-Guided Optimal Control for Online Time-Optimal Navigation\nFirst Author｜Under Review at RSS 2027\n- Learns a dynamics-independent arrival-cost field directly from depth images (decoupling global navigation cost from local obstacle cost), converting constrained time-optimal trajectory optimization into unconstrained DDP. - Achieves up to 5.8× faster planning and 3× shorter arrival time than constrained DDP (AL-HOP) in unknown cluttered scenes, with zero-shot transfer from double-integrator to quadrotor dynamics.\n\n\n\nCATO-MILP: Mixed-Integer Linear Programs for Contact-Aided Time-Optimal Trajectory Planning\nFirst Author｜Under Review at ICRA 2027\n- Investigates contact-aided time-optimal planning where a robot actively makes contact with obstacles to rebound and redirect velocity with minimal deceleration. - Formulates switched contact dynamics in a Mixed-Integer Linear Program (MILP) with an exact discrete-time spring contact model, reducing arrival time by 10.9%–17.1% on a flat quadrotor and 7.1%–9.4% on a double integrator over collision-free planning.\n\n\n\nDecentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments\nFirst Author｜Under Review at Autonomous Robots\n- Proposes a unified distributed exploration framework for unknown dynamic environments, integrating Bayesian filtering, time-decaying ergodic metrics, probabilistic connectivity, and an iLQR solver.\n\nVideo"
   },
   {
     "objectID": "resume.html#project-experience",

@@ -53,7 +53,10 @@ Combined reinforcement learning with model predictive control technology to enha
 ::: {.card .fade-in .delay-2}
 ## Decentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments (Under Review at Autonomous Robots)
 **First Author**｜2025.09 – 2026.02  
-![Numerical Simulation](images/iDMED.gif)  
+
+![Numerical Simulation](images/iDMED.gif){width=82%}
+
+![Real-Robot Experiment](images/iDMED_real.mp4){width=82% autoplay="true" loop="true" muted="true"}  
 **Project Description:**  
 Deploying collaborative search of distributed robots: Within the framework of exhaustive search, a unified framework is proposed for addressing the two key points of unknown dynamic environment and distributed robots. It integrates:  
 - Bayesian filter    

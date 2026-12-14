@@ -346,8 +346,9 @@ main.content code {
   border-radius: 4px;
 }
 
-/* Images inside Markdown columns / projects: crisp dark rounded frame, no cropping */
-#quarto-content img {
+/* Images & videos inside Markdown columns / projects: crisp dark rounded frame, no cropping */
+#quarto-content img,
+#quarto-content video {
   max-width: 100%;
   height: auto;
   border-radius: 12px;
@@ -358,12 +359,22 @@ main.content code {
   margin: 0.75rem 0 1.2rem 0;
 }
 
-#quarto-content .columns img {
+#quarto-content .columns img,
+#quarto-content .columns video {
   width: auto;
   max-width: 100%;
   max-height: 185px;
   object-fit: contain;
   margin: 0 auto;
+}
+
+/* Research side-by-side dual showcase (larger height than project thumbnails) */
+#quarto-content .research-pair img,
+#quarto-content .research-pair video {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+  margin: 0.5rem 0 0.9rem 0;
 }
 
 .columns {

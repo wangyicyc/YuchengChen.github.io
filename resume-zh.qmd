@@ -95,6 +95,8 @@ about:
 
 ![](images/iDMED.gif){width=82%}
 
+![](images/iDMED_real.mp4){width=82% autoplay="true" loop="true" muted="true"}
+
 ## 主要项目经历
 
 :::: {.columns}

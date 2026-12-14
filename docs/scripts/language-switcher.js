@@ -77,6 +77,13 @@
 
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
+
+    // 4. Ensure muted inline autoplay across Chrome/Edge/Safari
+    document.querySelectorAll('video[autoplay]').forEach((v) => {
+      v.muted = true;
+      v.playsInline = true;
+      v.play().catch(() => {});
+    });
   }
 
   if (document.readyState === 'loading') {

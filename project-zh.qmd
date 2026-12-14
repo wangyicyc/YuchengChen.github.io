@@ -46,7 +46,10 @@ title: "项目成果展示"
 ::: {.card .fade-in .delay-2}
 ## 未知动态环境下的分布式多机器人遍历规划探索（Autonomous Robots 在投）
 **第一作者**｜2025.09 – 2026.02  
-![数值仿真演示](images/iDMED.gif)  
+
+![数值仿真演示](images/iDMED.gif){width=82%}
+
+![真机实验演示](images/iDMED_real.mp4){width=82% autoplay="true" loop="true" muted="true"}  
 **项目描述：**  在未知的动态环境中，通过两两局部通信实现分布式多机器人的遍历搜索规划问题。  
 **本人负责任务**：  
   1. **遍历搜索**：部署基于频域分析的遍历搜索算法并利用iLQR求解，实现机器人对信息地图的探索。  

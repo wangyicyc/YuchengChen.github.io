@@ -82,20 +82,22 @@ Born in December 2003. Graduated with a B.Eng. in Mechanical Design, Manufacturi
 - Learns a dynamics-independent arrival-cost field directly from depth images (decoupling global navigation cost from local obstacle cost), converting constrained time-optimal trajectory optimization into unconstrained DDP.
 - Achieves up to 5.8× faster planning and 3× shorter arrival time than constrained DDP (AL-HOP) in unknown cluttered scenes, with zero-shot transfer from double-integrator to quadrotor dynamics.
 
-![](images/navcoc_teaser.png){width=72%}
+![](images/navcoc_teaser.png){width=82%}
 
 ### CATO-MILP: Mixed-Integer Linear Programs for Contact-Aided Time-Optimal Trajectory Planning
 **First Author**｜*Under Review at ICRA 2027*  
 - Investigates contact-aided time-optimal planning where a robot actively makes contact with obstacles to rebound and redirect velocity with minimal deceleration.
 - Formulates switched contact dynamics in a Mixed-Integer Linear Program (MILP) with an exact discrete-time spring contact model, reducing arrival time by 10.9%–17.1% on a flat quadrotor and 7.1%–9.4% on a double integrator over collision-free planning.
 
-![](images/cato_teaser.png){width=72%}
+![](images/cato_teaser.png){width=82%}
 
 ### Decentralized Multi-Robot Ergodic Planning for Exploration of Unknown Dynamic Environments
 **First Author**｜*Under Review at Autonomous Robots*  
 - Proposes a unified distributed exploration framework for unknown dynamic environments, integrating Bayesian filtering, time-decaying ergodic metrics, probabilistic connectivity, and an iLQR solver.
 
-![](images/iDMED.gif){width=76%}
+![](images/iDMED.gif){width=82%}
+
+![](images/iDMED_real.mp4){width=82% autoplay="true" loop="true" muted="true"}
 
 ## Project Experience
 
